@@ -1,0 +1,298 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #e9edf5;
+}
+
+/* NAVBAR */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 70px;
+  z-index: 1000;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: 600;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #4a6cf7;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: calc(100vh - 100px);
+  padding: 0 80px;
+  background: white;
+  margin: 100px 80px 40px;
+  border-radius: 20px;
+}
+
+.hero-text h1 {
+  font-size: 65px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.hero-text span {
+  color: #4a6cf7;
+}
+
+.desc {
+  margin-bottom: 35px;
+}
+
+/* BUTTON */
+.btn {
+  padding: 12px 30px;
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2f4ed8;
+}
+
+/* IMAGE */
+.blob {
+  width: 400px;
+  height: 350px;
+  background: #4a6cf7;
+  border-radius: 50% 40% 60% 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.blob img {
+  width: 85%;
+}
+
+/* SECTION */
+.section {
+  padding: 80px;
+}
+
+section {
+  margin-bottom: 80px;
+}
+
+/* ABOUT */
+.container-about {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 800px;
+  margin: 80px auto;
+}
+
+/* BOX */
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/*  TIMELINE */
+#education {
+  margin-top: 80px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 50px auto;
+  padding-left: 50px;
+}
+
+/* GARIS */
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  background: #4a6cf7;
+  top: 0;
+  bottom: 0;
+  left: 25px;
+}
+
+/* ITEM */
+.timeline-item {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+/* CARD */
+.timeline-content {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-left: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/*  TEXT  */
+h2 {
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* SOCIAL MEDIA */
+#social-media {
+  text-align: center;
+}
+
+#social-media p {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+#social-media a i {
+  font-size: 80px;
+  color: #333;
+}
+
+#social-media a i:hover {
+  transform: scale(1.2);
+  color: #007bff;
+}
+
+/* FIX NAVBAR */
+section {
+  padding-top: 120px;
+  margin-top: -120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*  MOBILE */
+@media (max-width: 768px) {
+
+  .header {
+    padding: 12px 20px;
+  }
+
+  .menu {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 90px 15px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .desc {
+    font-size: 14px;
+    max-width: 300px;
+    margin: 15px auto;
+  }
+
+  .hero-img {
+    margin-top: 25px;
+  }
+
+  .blob {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+  }
+
+  .blob img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+
+  .container-about {
+    margin: 50px 15px;
+  }
+
+  .box {
+    padding: 20px;
+  }
+
+  /* TIMELINE MOBILE */
+  .timeline {
+    margin: 30px 15px;
+    padding-left: 50px;
+  }
+
+  .timeline::after {
+    left: 25px;
+  }
+
+  .timeline-dot {
+    left: 25px;
+    top: 22px;
+    transform: translate(-50%, -50%);
+  }
+
+  .timeline-content {
+    margin-left: 20px;
+    padding: 18px;
+  }
+
+  .section {
+    padding: 60px 15px;
+  }
+
+  #social-media a i {
+    font-size: 45px;
+  }
+
+}
